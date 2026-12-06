@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "haptic_rtp",
+    "restype": "canopus",
+    "name": "小米手环震动音乐",
+    "description": "小米手环canopus模块，使用线性马达播放音乐，与vib_player搭配使用。因硬件限制，可能出现音质不好等情况，与本开发者无关，在使用此模块时造成马达损坏与本开开发者无关。",
+    "preview": [
+      "media/微信图片_20261206093118_27_15.jpg",
+      "media/微信图片_20261206093117_26_15.jpg",
+      "media/霓虹绿触感模块宣传海报.webp"
+    ],
+    "icon": "media/vibmotor-1x1.webp",
+    "cover": "media/haptic_rtp-3x2.webp",
+    "author": [
+      {
+        "name": "xieweisheng",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.1.1",
+      "file_name": "downloads/haptic_rtp-0.1.1.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "2.0.0"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
